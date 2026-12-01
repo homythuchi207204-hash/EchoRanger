@@ -1,0 +1,25 @@
+20261201_220556 | 9 pass, 0 fail, 13 chưa hoàn thành (bỏ qua) / 22 test
+
+Test                                                         Kết quả
+TestBandpass/passesInBandTone                                SKIP (chưa nộp)
+TestBandpass/attenuatesOutOfBandTone                         SKIP (chưa nộp)
+TestChirp/lengthMatchesDuration                              SKIP (chưa nộp)
+TestChirp/energyInsideBand                                   SKIP (chưa nộp)
+TestDashboardIO/loadMonoKeepsFsAndInfo                       PASS
+TestDashboardIO/loadStereoTakesChannel1                      PASS
+TestDashboardIO/missingFileThrows                            PASS
+TestDashboardIO/wrongExtensionThrows                         PASS
+TestDashboardIO/corruptedWavThrows                           PASS
+TestDashboardIO/qualityDetectsClippingAndSilence             PASS
+TestDashboardIO/sampleWavHasExpectedFormat                   PASS
+TestDashboardIO/dashboardOpensAndLoadsFile                   PASS
+TestDoppler/approachingTargetGivesPositiveVelocity           SKIP (chưa nộp)
+TestDoppler/stationaryTargetGivesZero                        SKIP (chưa nộp)
+TestHilbertCFAR/envelopeIsNonNegative                        PASS
+TestHilbertCFAR/singleEchoGivesOnePeak                       SKIP (chưa nộp)
+TestHilbertCFAR/noiseOnlyKeepsFalseAlarmLow                  SKIP (chưa nộp)
+TestLocalization/distanceFormula                             SKIP (chưa nộp)
+TestLocalization/parabolicInterpolationBeatsIntegerSample    SKIP (chưa nộp)
+TestLocalization/twoTargetsResolved                          SKIP (chưa nộp)
+TestMatchedFilter/peakAtTrueDelay                            SKIP (chưa nộp)
+TestMatchedFilter/snrImproves                                SKIP (chưa nộp)

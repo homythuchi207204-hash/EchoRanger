@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<testsuites>
+  <testsuite errors="0" failures="0" name="TestBandpass" skipped="2" tests="2" time="3.734">
+    <testcase classname="TestBandpass" name="passesInBandTone" time="3.347">
+      <skipped>An assumption was not met in TestBandpass/passesInBandTone and it filtered the remainder of the test.
+    ----------------
+    Test Diagnostic:
+    ----------------
+    Chưa có hàm bandpassFilter (module chưa nộp) – bỏ qua.
+    ---------------------
+    Framework Diagnostic:
+    ---------------------
+    assumeNotEmpty failed.
+    --&gt; The value must not be empty.
+    --&gt; The value has a size of [0  0].
+    
+    Actual char:
+      0×0 empty char array
+    ------------------
+    Stack Information:
+    ------------------
+    In C:\Users\THU CHI\OneDrive\xulytinhieuso\EchoRanger_TV8_repo\EchoRanger\tests\EchoRangerTestBase.m (EchoRangerTestBase.requireFunction) at 33
+    In C:\Users\THU CHI\OneDrive\xulytinhieuso\EchoRanger_TV8_repo\EchoRanger\tests\TestBandpass.m (TestBandpass.passesInBandTone) at 7</skipped>
+    </testcase>
+    <testcase classname="TestBandpass" name="attenuatesOutOfBandTone" time="0.38702">
+      <skipped>An assumption was not met in TestBandpass/attenuatesOutOfBandTone and it filtered the remainder of the test.
+    ----------------
+    Test Diagnostic:
+    ----------------
+    Chưa có hàm bandpassFilter (module chưa nộp) – bỏ qua.
+    ---------------------
+    Framework Diagnostic:
+    ---------------------
+    assumeNotEmpty failed.
+    --&gt; The value must not be empty.
+    --&gt; The value has a size of [0  0].
+    
+    Actual char:
+      0×0 empty char array
+    ------------------
+    Stack Information:
+    ------------------
+    In C:\Users\THU CHI\OneDrive\xulytinhieuso\EchoRanger_TV8_repo\EchoRanger\tests\EchoRangerTestBase.m (EchoRangerTestBase.requireFunction) at 33
+    In C:\Users\THU CHI\OneDrive\xulytinhieuso\EchoRanger_TV8_repo\EchoRanger\tests\TestBandpass.m (TestBandpass.attenuatesOutOfBandTone) at 16</skipped>
+    </testcase>
+  </testsuite>
+  <testsuite errors="0" failures="0" name="TestChirp" skipped="2" tests="2" time="0.5946">
+    <testcase classname="TestChirp" name="lengthMatchesDuration" time="0.38822">
+      <skipped>An assumption was not met in TestChirp/lengthMatchesDuration and it filtered the remainder of the test.
+    ----------------
+    Test Diagnostic:
+    ----------------
+    Chưa có hàm generateChirp (module chưa nộp) – bỏ qua.
+    ---------------------
+    Framework Diagnostic:
+    ---------------------
+    assumeNotEmpty failed.
+    --&gt; The value must not be empty.
+    --&gt; The value has a size of [0  0].
+    
+    Actual char:
+      0×0 empty char array
+    ------------------
+    Stack Information:
+    ------------------
+    In C:\Users\THU CHI\OneDrive\xulytinhieuso\EchoRanger_TV8_repo\EchoRanger\tests\EchoRangerTestBase.m (EchoRangerTestBase.requireFunction) at 33
+    In C:\Users\THU CHI\OneDrive\xulytinhieuso\EchoRanger_TV8_repo\EchoRanger\tests\TestChirp.m (TestChirp.lengthMatchesDuration) at 7</skipped>
+    </testcase>
+    <testcase classname="TestChirp" name="energyInsideBand" time="0.20638">
+      <skipped>An assumption was not met in TestChirp/energyInsideBand and it filtered the remainder of the test.
+    ----------------
+    Test Diagnostic:
+    ----------------
+    Chưa có hàm generateChirp (module chưa nộp) – bỏ qua.
+    ---------------------
+    Framework Diagnostic:
+    ---------------------
+    assumeNotEmpty failed.
+    --&gt; The value must not be empty.
+    --&gt; The value has a size of [0  0].
+    
+    Actual char:
+      0×0 empty char array
+    ------------------
+    Stack Information:
+    ------------------
+    In C:\Users\THU CHI\OneDrive\xulytinhieuso\EchoRanger_TV8_repo\EchoRanger\tests\EchoRangerTestBase.m (EchoRangerTestBase.requireFunction) at 33
+    In C:\Users\THU CHI\OneDrive\xulytinhieuso\EchoRanger_TV8_repo\EchoRanger\tests\TestChirp.m (TestChirp.energyInsideBand) at 13</skipped>
+    </testcase>
+  </testsuite>
+  <testsuite errors="0" failures="0" name="TestDashboardIO" skipped="0" tests="8" time="16.2727">
+    <testcase classname="TestDashboardIO" name="loadMonoKeepsFsAndInfo" time="1.2596"/>
+    <testcase classname="TestDashboardIO" name="loadStereoTakesChannel1" time="0.10104"/>
+    <testcase classname="TestDashboardIO" name="missingFileThrows" time="0.4037"/>
+    <testcase classname="TestDashboardIO" name="wrongExtensionThrows" time="0.025185"/>
+    <testcase classname="TestDashboardIO" name="corruptedWavThrows" time="0.23333"/>
+    <testcase classname="TestDashboardIO" name="qualityDetectsClippingAndSilence" time="0.10107"/>
+    <testcase classname="TestDashboardIO" name="sampleWavHasExpectedFormat" time="0.45494"/>
+    <testcase classname="TestDashboardIO" name="dashboardOpensAndLoadsFile" time="13.6938"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" name="TestDoppler" skipped="2" tests="2" time="1.3904">
+    <testcase classname="TestDoppler" name="approachingTargetGivesPositiveVelocity" time="0.99426">
+      <skipped>An assumption was not met in TestDoppler/approachingTargetGivesPositiveVelocity and it filtered the remainder of the test.
+    ----------------
+    Test Diagnostic:
+    ----------------
+    Chưa có hàm estimateDoppler (module chưa nộp) – bỏ qua.
+    ---------------------
+    Framework Diagnostic:
+    ---------------------
+    assumeNotEmpty failed.
+    --&gt; The value must not be empty.
+    --&gt; The value has a size of [0  0].
+    
+    Actual char:
+      0×0 empty char array
+    ------------------
+    Stack Information:
+    ------------------
+    In C:\Users\THU CHI\OneDrive\xulytinhieuso\EchoRanger_TV8_repo\EchoRanger\tests\EchoRangerTestBase.m (EchoRangerTestBase.requireFunction) at 33
+    In C:\Users\THU CHI\OneDrive\xulytinhieuso\EchoRanger_TV8_repo\EchoRanger\tests\TestDoppler.m (TestDoppler.approachingTargetGivesPositiveVelocity) at 7</skipped>
+    </testcase>
+    <testcase classname="TestDoppler" name="stationaryTargetGivesZero" time="0.39611">
+      <skipped>An assumption was not met in TestDoppler/stationaryTargetGivesZero and it filtered the remainder of the test.
+    ----------------
+    Test Diagnostic:
+    ----------------
+    Chưa có hàm estimateDoppler (module chưa nộp) – bỏ qua.
+    ---------------------
+    Framework Diagnostic:
+    ---------------------
+    assumeNotEmpty failed.
+    --&gt; The value must not be empty.
+    --&gt; The value has a size of [0  0].
+    
+    Actual char:
+      0×0 empty char array
+    ------------------
+    Stack Information:
+    ------------------
+    In C:\Users\THU CHI\OneDrive\xulytinhieuso\EchoRanger_TV8_repo\EchoRanger\tests\EchoRangerTestBase.m (EchoRangerTestBase.requireFunction) at 33
+    In C:\Users\THU CHI\OneDrive\xulytinhieuso\EchoRanger_TV8_repo\EchoRanger\tests\TestDoppler.m (TestDoppler.stationaryTargetGivesZero) at 12</skipped>
+    </testcase>
+  </testsuite>
+  <testsuite errors="0" failures="0" name="TestHilbertCFAR" skipped="2" tests="3" time="1.0841">
+    <testcase classname="TestHilbertCFAR" name="envelopeIsNonNegative" time="0.56386"/>
+    <testcase classname="TestHilbertCFAR" name="singleEchoGivesOnePeak" time="0.13596">
+      <skipped>An assumption was not met in TestHilbertCFAR/singleEchoGivesOnePeak and it filtered the remainder of the test.
+    ----------------
+    Test Diagnostic:
+    ----------------
+    Chưa có hàm detectPeaks (module chưa nộp) – bỏ qua.
+    ---------------------
+    Framework Diagnostic:
+    ---------------------
+    assumeNotEmpty failed.
+    --&gt; The value must not be empty.
+    --&gt; The value has a size of [0  0].
+    
+    Actual char:
+      0×0 empty char array
+    ------------------
+    Stack Information:
+    ------------------
+    In C:\Users\THU CHI\OneDrive\xulytinhieuso\EchoRanger_TV8_repo\EchoRanger\tests\EchoRangerTestBase.m (EchoRangerTestBase.requireFunction) at 33
+    In C:\Users\THU CHI\OneDrive\xulytinhieuso\EchoRanger_TV8_repo\EchoRanger\tests\TestHilbertCFAR.m (TestHilbertCFAR.singleEchoGivesOnePeak) at 14</skipped>
+    </testcase>
+    <testcase classname="TestHilbertCFAR" name="noiseOnlyKeepsFalseAlarmLow" time="0.38432">
+      <skipped>An assumption was not met in TestHilbertCFAR/noiseOnlyKeepsFalseAlarmLow and it filtered the remainder of the test.
+    ----------------
+    Test Diagnostic:
+    ----------------
+    Chưa có hàm detectPeaks (module chưa nộp) – bỏ qua.
+    ---------------------
+    Framework Diagnostic:
+    ---------------------
+    assumeNotEmpty failed.
+    --&gt; The value must not be empty.
+    --&gt; The value has a size of [0  0].
+    
+    Actual char:
+      0×0 empty char array
+    ------------------
+    Stack Information:
+    ------------------
+    In C:\Users\THU CHI\OneDrive\xulytinhieuso\EchoRanger_TV8_repo\EchoRanger\tests\EchoRangerTestBase.m (EchoRangerTestBase.requireFunction) at 33
+    In C:\Users\THU CHI\OneDrive\xulytinhieuso\EchoRanger_TV8_repo\EchoRanger\tests\TestHilbertCFAR.m (TestHilbertCFAR.noiseOnlyKeepsFalseAlarmLow) at 19</skipped>
+    </testcase>
+  </testsuite>
+  <testsuite errors="0" failures="0" name="TestLocalization" skipped="3" tests="3" time="1.1004">
+    <testcase classname="TestLocalization" name="distanceFormula" time="0.56107">
+      <skipped>An assumption was not met in TestLocalization/distanceFormula and it filtered the remainder of the test.
+    ----------------
+    Test Diagnostic:
+    ----------------
+    Chưa có hàm estimateDistance (module chưa nộp) – bỏ qua.
+    ---------------------
+    Framework Diagnostic:
+    ---------------------
+    assumeNotEmpty failed.
+    --&gt; The value must not be empty.
+    --&gt; The value has a size of [0  0].
+    
+    Actual char:
+      0×0 empty char array
+    ------------------
+    Stack Information:
+    ------------------
+    In C:\Users\THU CHI\OneDrive\xulytinhieuso\EchoRanger_TV8_repo\EchoRanger\tests\EchoRangerTestBase.m (EchoRangerTestBase.requireFunction) at 33
+    In C:\Users\THU CHI\OneDrive\xulytinhieuso\EchoRanger_TV8_repo\EchoRanger\tests\TestLocalization.m (TestLocalization.distanceFormula) at 7</skipped>
+    </testcase>
+    <testcase classname="TestLocalization" name="parabolicInterpolationBeatsIntegerSample" time="0.11782">
+      <skipped>An assumption was not met in TestLocalization/parabolicInterpolationBeatsIntegerSample and it filtered the remainder of the test.
+    ----------------
+    Test Diagnostic:
+    ----------------
+    Chưa có hàm parabolicInterp (module chưa nộp) – bỏ qua.
+    ---------------------
+    Framework Diagnostic:
+    ---------------------
+    assumeNotEmpty failed.
+    --&gt; The value must not be empty.
+    --&gt; The value has a size of [0  0].
+    
+    Actual char:
+      0×0 empty char array
+    ------------------
+    Stack Information:
+    ------------------
+    In C:\Users\THU CHI\OneDrive\xulytinhieuso\EchoRanger_TV8_repo\EchoRanger\tests\EchoRangerTestBase.m (EchoRangerTestBase.requireFunction) at 33
+    In C:\Users\THU CHI\OneDrive\xulytinhieuso\EchoRanger_TV8_repo\EchoRanger\tests\TestLocalization.m (TestLocalization.parabolicInterpolationBeatsIntegerSample) at 14</skipped>
+    </testcase>
+    <testcase classname="TestLocalization" name="twoTargetsResolved" time="0.42147">
+      <skipped>An assumption was not met in TestLocalization/twoTargetsResolved and it filtered the remainder of the test.
+    ----------------
+    Test Diagnostic:
+    ----------------
+    Chưa có hàm estimateDistance (module chưa nộp) – bỏ qua.
+    ---------------------
+    Framework Diagnostic:
+    ---------------------
+    assumeNotEmpty failed.
+    --&gt; The value must not be empty.
+    --&gt; The value has a size of [0  0].
+    
+    Actual char:
+      0×0 empty char array
+    ------------------
+    Stack Information:
+    ------------------
+    In C:\Users\THU CHI\OneDrive\xulytinhieuso\EchoRanger_TV8_repo\EchoRanger\tests\EchoRangerTestBase.m (EchoRangerTestBase.requireFunction) at 33
+    In C:\Users\THU CHI\OneDrive\xulytinhieuso\EchoRanger_TV8_repo\EchoRanger\tests\TestLocalization.m (TestLocalization.twoTargetsResolved) at 19</skipped>
+    </testcase>
+  </testsuite>
+  <testsuite errors="0" failures="0" name="TestMatchedFilter" skipped="2" tests="2" time="0.99507">
+    <testcase classname="TestMatchedFilter" name="peakAtTrueDelay" time="0.61466">
+      <skipped>An assumption was not met in TestMatchedFilter/peakAtTrueDelay and it filtered the remainder of the test.
+    ----------------
+    Test Diagnostic:
+    ----------------
+    Chưa có hàm matchedFilter (module chưa nộp) – bỏ qua.
+    ---------------------
+    Framework Diagnostic:
+    ---------------------
+    assumeNotEmpty failed.
+    --&gt; The value must not be empty.
+    --&gt; The value has a size of [0  0].
+    
+    Actual char:
+      0×0 empty char array
+    ------------------
+    Stack Information:
+    ------------------
+    In C:\Users\THU CHI\OneDrive\xulytinhieuso\EchoRanger_TV8_repo\EchoRanger\tests\EchoRangerTestBase.m (EchoRangerTestBase.requireFunction) at 33
+    In C:\Users\THU CHI\OneDrive\xulytinhieuso\EchoRanger_TV8_repo\EchoRanger\tests\TestMatchedFilter.m (TestMatchedFilter.peakAtTrueDelay) at 7</skipped>
+    </testcase>
+    <testcase classname="TestMatchedFilter" name="snrImproves" time="0.38042">
+      <skipped>An assumption was not met in TestMatchedFilter/snrImproves and it filtered the remainder of the test.
+    ----------------
+    Test Diagnostic:
+    ----------------
+    Chưa có hàm matchedFilter (module chưa nộp) – bỏ qua.
+    ---------------------
+    Framework Diagnostic:
+    ---------------------
+    assumeNotEmpty failed.
+    --&gt; The value must not be empty.
+    --&gt; The value has a size of [0  0].
+    
+    Actual char:
+      0×0 empty char array
+    ------------------
+    Stack Information:
+    ------------------
+    In C:\Users\THU CHI\OneDrive\xulytinhieuso\EchoRanger_TV8_repo\EchoRanger\tests\EchoRangerTestBase.m (EchoRangerTestBase.requireFunction) at 33
+    In C:\Users\THU CHI\OneDrive\xulytinhieuso\EchoRanger_TV8_repo\EchoRanger\tests\TestMatchedFilter.m (TestMatchedFilter.snrImproves) at 17</skipped>
+    </testcase>
+  </testsuite>
+</testsuites>
