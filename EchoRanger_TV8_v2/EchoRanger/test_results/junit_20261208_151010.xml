@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<testsuites>
+  <testsuite errors="0" failures="0" name="TestDashboardIO" skipped="0" tests="8" time="4.6554">
+    <testcase classname="TestDashboardIO" name="loadMonoKeepsFsAndInfo" time="0.72847"/>
+    <testcase classname="TestDashboardIO" name="loadStereoTakesChannel1" time="0.043241"/>
+    <testcase classname="TestDashboardIO" name="missingFileThrows" time="0.079746"/>
+    <testcase classname="TestDashboardIO" name="wrongExtensionThrows" time="0.024449"/>
+    <testcase classname="TestDashboardIO" name="corruptedWavThrows" time="0.063638"/>
+    <testcase classname="TestDashboardIO" name="qualityDetectsClippingAndSilence" time="0.042537"/>
+    <testcase classname="TestDashboardIO" name="sampleWavHasExpectedFormat" time="0.079929"/>
+    <testcase classname="TestDashboardIO" name="dashboardOpensAndLoadsFile" time="3.5934"/>
+  </testsuite>
+  <testsuite errors="0" failures="1" name="TestDashboardStream" skipped="0" tests="3" time="7.3386">
+    <testcase classname="TestDashboardStream" name="loadFileShowsPipelineResult" time="1.2274"/>
+    <testcase classname="TestDashboardStream" name="streamStepTracksTarget" time="2.4038"/>
+    <testcase classname="TestDashboardStream" name="startStopStreamTimer" time="3.7074">
+      <failure type="VerificationFailure">Verification failed in TestDashboardStream/startStopStreamTimer.
+    ---------------------
+    Framework Diagnostic:
+    ---------------------
+    verifyGreaterThan failed.
+    --&gt; The value must be greater than the minimum value.
+    
+    Actual Value:
+         3
+    Minimum Value (Exclusive):
+         3
+    ------------------
+    Stack Information:
+    ------------------
+    In C:\Users\THU CHI\Downloads\EchoRanger_TV8_T23_12_07\EchoRanger_TV8_v2\EchoRanger\tests\TestDashboardStream.m (TestDashboardStream.startStopStreamTimer) at 46</failure>
+    </testcase>
+  </testsuite>
+  <testsuite errors="0" failures="0" name="TestPipeline" skipped="0" tests="11" time="1.6306">
+    <testcase classname="TestPipeline" name="distanceAccuracyAtHighSnr" time="0.33082"/>
+    <testcase classname="TestPipeline" name="lowSnrStillDetects" time="0.098706"/>
+    <testcase classname="TestPipeline" name="subSampleInterpolationBeatsIntegerSample" time="0.014651"/>
+    <testcase classname="TestPipeline" name="twoTargetsResolved" time="0.021736"/>
+    <testcase classname="TestPipeline" name="closeTargetsResolvedAt6cm" time="0.0068979"/>
+    <testcase classname="TestPipeline" name="noiseOnlyKeepsFalseAlarmLow" time="0.20376"/>
+    <testcase classname="TestPipeline" name="velocityFromTrackSign" time="0.010166"/>
+    <testcase classname="TestPipeline" name="streamingVelocityEndToEnd" time="0.068566"/>
+    <testcase classname="TestPipeline" name="hooksReplaceReferenceStages" time="0.011969"/>
+    <testcase classname="TestPipeline" name="soundSpeedFormula" time="0.0079341"/>
+    <testcase classname="TestPipeline" name="errorTableMeetsToleranceAtSnr10AndAbove" time="0.8554"/>
+  </testsuite>
+  <testsuite errors="0" failures="0" name="TestTeamModules" skipped="7" tests="7" time="0.95918">
+    <testcase classname="TestTeamModules" name="chirpLengthAndBand" time="0.51833">
+      <skipped>An assumption was not met in TestTeamModules/chirpLengthAndBand and it filtered the remainder of the test.
+    ----------------
+    Test Diagnostic:
+    ----------------
+    Chưa cắm hook "chirp" trong app/er_teamHooks.m – bỏ qua.
+    ---------------------
+    Framework Diagnostic:
+    ---------------------
+    assumeTrue failed.
+    --&gt; The value must evaluate to "true".
+    
+    Actual Value:
+      logical
+    
+       0
+    ------------------
+    Stack Information:
+    ------------------
+    In C:\Users\THU CHI\Downloads\EchoRanger_TV8_T23_12_07\EchoRanger_TV8_v2\EchoRanger\tests\TestTeamModules.m (TestTeamModules.requireHook) at 9
+    In C:\Users\THU CHI\Downloads\EchoRanger_TV8_T23_12_07\EchoRanger_TV8_v2\EchoRanger\tests\TestTeamModules.m (TestTeamModules.chirpLengthAndBand) at 17</skipped>
+    </testcase>
+    <testcase classname="TestTeamModules" name="bandpassPassesAndBlocks" time="0.042462">
+      <skipped>An assumption was not met in TestTeamModules/bandpassPassesAndBlocks and it filtered the remainder of the test.
+    ----------------
+    Test Diagnostic:
+    ----------------
+    Chưa cắm hook "bandpass" trong app/er_teamHooks.m – bỏ qua.
+    ---------------------
+    Framework Diagnostic:
+    ---------------------
+    assumeTrue failed.
+    --&gt; The value must evaluate to "true".
+    
+    Actual Value:
+      logical
+    
+       0
+    ------------------
+    Stack Information:
+    ------------------
+    In C:\Users\THU CHI\Downloads\EchoRanger_TV8_T23_12_07\EchoRanger_TV8_v2\EchoRanger\tests\TestTeamModules.m (TestTeamModules.requireHook) at 9
+    In C:\Users\THU CHI\Downloads\EchoRanger_TV8_T23_12_07\EchoRanger_TV8_v2\EchoRanger\tests\TestTeamModules.m (TestTeamModules.bandpassPassesAndBlocks) at 28</skipped>
+    </testcase>
+    <testcase classname="TestTeamModules" name="matchedFilterPeakAtTrueDelay" time="0.04209">
+      <skipped>An assumption was not met in TestTeamModules/matchedFilterPeakAtTrueDelay and it filtered the remainder of the test.
+    ----------------
+    Test Diagnostic:
+    ----------------
+    Chưa cắm hook "matchedFilter" trong app/er_teamHooks.m – bỏ qua.
+    ---------------------
+    Framework Diagnostic:
+    ---------------------
+    assumeTrue failed.
+    --&gt; The value must evaluate to "true".
+    
+    Actual Value:
+      logical
+    
+       0
+    ------------------
+    Stack Information:
+    ------------------
+    In C:\Users\THU CHI\Downloads\EchoRanger_TV8_T23_12_07\EchoRanger_TV8_v2\EchoRanger\tests\TestTeamModules.m (TestTeamModules.requireHook) at 9
+    In C:\Users\THU CHI\Downloads\EchoRanger_TV8_T23_12_07\EchoRanger_TV8_v2\EchoRanger\tests\TestTeamModules.m (TestTeamModules.matchedFilterPeakAtTrueDelay) at 39</skipped>
+    </testcase>
+    <testcase classname="TestTeamModules" name="matchedFilterImprovesSnr" time="0.043669">
+      <skipped>An assumption was not met in TestTeamModules/matchedFilterImprovesSnr and it filtered the remainder of the test.
+    ----------------
+    Test Diagnostic:
+    ----------------
+    Chưa cắm hook "matchedFilter" trong app/er_teamHooks.m – bỏ qua.
+    ---------------------
+    Framework Diagnostic:
+    ---------------------
+    assumeTrue failed.
+    --&gt; The value must evaluate to "true".
+    
+    Actual Value:
+      logical
+    
+       0
+    ------------------
+    Stack Information:
+    ------------------
+    In C:\Users\THU CHI\Downloads\EchoRanger_TV8_T23_12_07\EchoRanger_TV8_v2\EchoRanger\tests\TestTeamModules.m (TestTeamModules.requireHook) at 9
+    In C:\Users\THU CHI\Downloads\EchoRanger_TV8_T23_12_07\EchoRanger_TV8_v2\EchoRanger\tests\TestTeamModules.m (TestTeamModules.matchedFilterImprovesSnr) at 49</skipped>
+    </testcase>
+    <testcase classname="TestTeamModules" name="envelopeNonNegative" time="0.044012">
+      <skipped>An assumption was not met in TestTeamModules/envelopeNonNegative and it filtered the remainder of the test.
+    ----------------
+    Test Diagnostic:
+    ----------------
+    Chưa cắm hook "envelope" trong app/er_teamHooks.m – bỏ qua.
+    ---------------------
+    Framework Diagnostic:
+    ---------------------
+    assumeTrue failed.
+    --&gt; The value must evaluate to "true".
+    
+    Actual Value:
+      logical
+    
+       0
+    ------------------
+    Stack Information:
+    ------------------
+    In C:\Users\THU CHI\Downloads\EchoRanger_TV8_T23_12_07\EchoRanger_TV8_v2\EchoRanger\tests\TestTeamModules.m (TestTeamModules.requireHook) at 9
+    In C:\Users\THU CHI\Downloads\EchoRanger_TV8_T23_12_07\EchoRanger_TV8_v2\EchoRanger\tests\TestTeamModules.m (TestTeamModules.envelopeNonNegative) at 59</skipped>
+    </testcase>
+    <testcase classname="TestTeamModules" name="detectPeaksSingleEcho" time="0.043492">
+      <skipped>An assumption was not met in TestTeamModules/detectPeaksSingleEcho and it filtered the remainder of the test.
+    ----------------
+    Test Diagnostic:
+    ----------------
+    Chưa cắm hook "detectPeaks" trong app/er_teamHooks.m – bỏ qua.
+    ---------------------
+    Framework Diagnostic:
+    ---------------------
+    assumeTrue failed.
+    --&gt; The value must evaluate to "true".
+    
+    Actual Value:
+      logical
+    
+       0
+    ------------------
+    Stack Information:
+    ------------------
+    In C:\Users\THU CHI\Downloads\EchoRanger_TV8_T23_12_07\EchoRanger_TV8_v2\EchoRanger\tests\TestTeamModules.m (TestTeamModules.requireHook) at 9
+    In C:\Users\THU CHI\Downloads\EchoRanger_TV8_T23_12_07\EchoRanger_TV8_v2\EchoRanger\tests\TestTeamModules.m (TestTeamModules.detectPeaksSingleEcho) at 67</skipped>
+    </testcase>
+    <testcase classname="TestTeamModules" name="velocityFromTrackApproaching" time="0.22512">
+      <skipped>An assumption was not met in TestTeamModules/velocityFromTrackApproaching and it filtered the remainder of the test.
+    ----------------
+    Test Diagnostic:
+    ----------------
+    Chưa cắm hook "velocity" trong app/er_teamHooks.m – bỏ qua.
+    ---------------------
+    Framework Diagnostic:
+    ---------------------
+    assumeTrue failed.
+    --&gt; The value must evaluate to "true".
+    
+    Actual Value:
+      logical
+    
+       0
+    ------------------
+    Stack Information:
+    ------------------
+    In C:\Users\THU CHI\Downloads\EchoRanger_TV8_T23_12_07\EchoRanger_TV8_v2\EchoRanger\tests\TestTeamModules.m (TestTeamModules.requireHook) at 9
+    In C:\Users\THU CHI\Downloads\EchoRanger_TV8_T23_12_07\EchoRanger_TV8_v2\EchoRanger\tests\TestTeamModules.m (TestTeamModules.velocityFromTrackApproaching) at 77</skipped>
+    </testcase>
+  </testsuite>
+</testsuites>

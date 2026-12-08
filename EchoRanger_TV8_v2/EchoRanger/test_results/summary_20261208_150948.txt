@@ -1,0 +1,32 @@
+20261208_150948 | 22 pass, 0 fail, 7 chưa hoàn thành (bỏ qua) / 29 test
+
+Test                                                         Kết quả
+TestDashboardIO/loadMonoKeepsFsAndInfo                       PASS
+TestDashboardIO/loadStereoTakesChannel1                      PASS
+TestDashboardIO/missingFileThrows                            PASS
+TestDashboardIO/wrongExtensionThrows                         PASS
+TestDashboardIO/corruptedWavThrows                           PASS
+TestDashboardIO/qualityDetectsClippingAndSilence             PASS
+TestDashboardIO/sampleWavHasExpectedFormat                   PASS
+TestDashboardIO/dashboardOpensAndLoadsFile                   PASS
+TestDashboardStream/loadFileShowsPipelineResult              PASS
+TestDashboardStream/streamStepTracksTarget                   PASS
+TestDashboardStream/startStopStreamTimer                     PASS
+TestPipeline/distanceAccuracyAtHighSnr                       PASS
+TestPipeline/lowSnrStillDetects                              PASS
+TestPipeline/subSampleInterpolationBeatsIntegerSample        PASS
+TestPipeline/twoTargetsResolved                              PASS
+TestPipeline/closeTargetsResolvedAt6cm                       PASS
+TestPipeline/noiseOnlyKeepsFalseAlarmLow                     PASS
+TestPipeline/velocityFromTrackSign                           PASS
+TestPipeline/streamingVelocityEndToEnd                       PASS
+TestPipeline/hooksReplaceReferenceStages                     PASS
+TestPipeline/soundSpeedFormula                               PASS
+TestPipeline/errorTableMeetsToleranceAtSnr10AndAbove         PASS
+TestTeamModules/chirpLengthAndBand                           SKIP (chưa nộp)
+TestTeamModules/bandpassPassesAndBlocks                      SKIP (chưa nộp)
+TestTeamModules/matchedFilterPeakAtTrueDelay                 SKIP (chưa nộp)
+TestTeamModules/matchedFilterImprovesSnr                     SKIP (chưa nộp)
+TestTeamModules/envelopeNonNegative                          SKIP (chưa nộp)
+TestTeamModules/detectPeaksSingleEcho                        SKIP (chưa nộp)
+TestTeamModules/velocityFromTrackApproaching                 SKIP (chưa nộp)
